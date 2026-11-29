@@ -1,21 +1,22 @@
-heartbeat 2026-11-22T11:40:43Z run=45018401197 result=failure
+heartbeat 2026-11-29T18:06:04Z run=46292523922 result=failure
 == JPE
-PASS keepalive: last success 2026-11-22T03:45:05.6693080+00:00 by hexad-vps is newer than 2.00:00:00; skipping
-duration: 1.2s
+PASS keepalive: last success 2026-11-29T03:45:03.4173031+00:00 by hexad-vps is newer than 2.00:00:00; skipping
+duration: 1.4s
 transactions: total=5 AcquireLease=1 GetProperties=2 ReleaseLease=1 SetMetadata=1
 SUMMARY ghost: blobs=67707 ghosted=0 hydrated=0 failed=0 ignored=0 not-block=0
 ERROR ghost: RequestFailedException[400/InvalidMetadata]
-duration: 50.4s
+duration: 57.0s
 == WUS2
-PASS keepalive: last success 2026-11-22T03:50:15.5170946+00:00 by hexad-vps is newer than 2.00:00:00; skipping
-duration: 0.4s
+PASS keepalive: last success 2026-11-29T03:53:51.1586920+00:00 by hexad-vps is newer than 2.00:00:00; skipping
+duration: 0.7s
 transactions: total=5 AcquireLease=1 GetProperties=2 ReleaseLease=1 SetMetadata=1
-PASS ghost: held by another runner; nothing to do
-duration: 0.3s
+ERRORS ghost: RequestFailedException[412/ConditionNotMet]=160
+SUMMARY ghost: blobs=191507 ghosted=441 hydrated=0 failed=160 ignored=71407 not-block=286
+duration: 405.1s
 == WUS
-PASS keepalive: last success 2026-11-22T03:55:05.4388287+00:00 by hexad-vps is newer than 2.00:00:00; skipping
-duration: 0.4s
+PASS keepalive: last success 2026-11-29T03:55:05.4795491+00:00 by hexad-vps is newer than 2.00:00:00; skipping
+duration: 0.7s
 transactions: total=5 AcquireLease=1 GetProperties=2 ReleaseLease=1 SetMetadata=1
 SUMMARY ghost: blobs=1574 ghosted=0 hydrated=0 failed=0 ignored=0 not-block=0
 ERROR ghost: RequestFailedException[400/InvalidMetadata]
-duration: 1.3s
+duration: 1.9s
