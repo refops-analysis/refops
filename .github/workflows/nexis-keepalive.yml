@@ -59,9 +59,9 @@ jobs:
             stale=6h; [ "$name" = WUS2 ] && stale=5h   # media-wus2 is ghosted in-region by the aca-wus2 job; this is only its fallback
             var="MEDIA_${name}_SAS_URL"; uri="${!var}"
             echo "== $name"                      | tee -a "$out"
-            "$N" keepalive --quiet --uri "$uri" --keepalive-interval 5d --runner github-refops \
+            "$N" keepalive --quiet --uri "$uri" --keepalive-interval 3d --runner github-refops \
               --expected-runners hexad-vps ado-refresh-drives --only-if-stale 48h 2>&1 | tee -a "$out" || rc=1
-            "$N" dehydrate --quiet --uri "$uri" --expiry 20m --min-dehydrate-size 2000000 --keepalive-interval 5d \
+            "$N" dehydrate --quiet --uri "$uri" --expiry 20m --min-dehydrate-size 2000000 --keepalive-interval 3d \
               --runner github-refops --only-if-stale "$stale" 2>&1 | tee -a "$out" || rc=1
           done
           {
