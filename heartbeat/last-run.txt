@@ -1,22 +1,19 @@
-heartbeat 2026-11-29T18:06:04Z run=46292523922 result=failure
+heartbeat 2026-12-07T00:22:55Z run=47721978770 result=success
 == JPE
-PASS keepalive: last success 2026-11-29T03:45:03.4173031+00:00 by hexad-vps is newer than 2.00:00:00; skipping
-duration: 1.4s
-transactions: total=5 AcquireLease=1 GetProperties=2 ReleaseLease=1 SetMetadata=1
-SUMMARY ghost: blobs=67707 ghosted=0 hydrated=0 failed=0 ignored=0 not-block=0
-ERROR ghost: RequestFailedException[400/InvalidMetadata]
-duration: 57.0s
+PASS keepalive: last success 2026-12-06T04:30:06.5790053+00:00 by hexad-vps is newer than 2.00:00:00; skipping
+duration: 1.1s
+transactions: total=6 AcquireLease=1 AppendBlock=1 GetProperties=2 ReleaseLease=1 SetMetadata=1
+PASS ghost: last success 2026-12-07T00:01:40.3449684+00:00 by hexad-vps is newer than 06:00:00; skipping
+duration: 1.1s
 == WUS2
-PASS keepalive: last success 2026-11-29T03:53:51.1586920+00:00 by hexad-vps is newer than 2.00:00:00; skipping
-duration: 0.7s
-transactions: total=5 AcquireLease=1 GetProperties=2 ReleaseLease=1 SetMetadata=1
-ERRORS ghost: RequestFailedException[412/ConditionNotMet]=160
-SUMMARY ghost: blobs=191507 ghosted=441 hydrated=0 failed=160 ignored=71407 not-block=286
-duration: 405.1s
+PASS keepalive: last success 2026-12-06T09:01:29.4501789+00:00 by aca-wus2 is newer than 2.00:00:00; skipping
+duration: 0.2s
+transactions: total=6 AcquireLease=1 AppendBlock=1 GetProperties=2 ReleaseLease=1 SetMetadata=1
+PASS ghost: last success 2026-12-07T00:01:42.1998453+00:00 by aca-wus2 is newer than 05:00:00; skipping
+duration: 0.3s
 == WUS
-PASS keepalive: last success 2026-11-29T03:55:05.4795491+00:00 by hexad-vps is newer than 2.00:00:00; skipping
-duration: 0.7s
-transactions: total=5 AcquireLease=1 GetProperties=2 ReleaseLease=1 SetMetadata=1
-SUMMARY ghost: blobs=1574 ghosted=0 hydrated=0 failed=0 ignored=0 not-block=0
-ERROR ghost: RequestFailedException[400/InvalidMetadata]
-duration: 1.9s
+PASS keepalive: last success 2026-12-06T05:01:39.8277821+00:00 by ado-refresh-drives is newer than 2.00:00:00; skipping
+duration: 0.4s
+transactions: total=6 AcquireLease=1 AppendBlock=1 GetProperties=2 ReleaseLease=1 SetMetadata=1
+PASS ghost: last success 2026-12-07T00:10:10.2359610+00:00 by hexad-vps is newer than 06:00:00; skipping
+duration: 0.4s
